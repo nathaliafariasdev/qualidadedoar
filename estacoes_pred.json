@@ -4,79 +4,79 @@
     "nome":"São Paulo (USP)",
     "lat":-23.5556,
     "lon":-46.7303,
-    "pm2_5_pred":16.38,
-    "pm10_pred":16.48,
-    "ultima_atualizacao":"22\/12\/2026 18:00",
-    "mapa_atualizado_em":"2026-12-22T21:00:13.839655-03:00"
+    "pm2_5_pred":31.83,
+    "pm10_pred":31.83,
+    "ultima_atualizacao":"22\/12\/2026 23:00",
+    "mapa_atualizado_em":"2026-12-22T23:21:46.570297-03:00"
   },
   {
     "codigo":"SJSP",
     "nome":"São José dos Campos",
     "lat":-23.2089,
     "lon":-45.8628,
-    "pm2_5_pred":11.21,
-    "pm10_pred":11.38,
-    "ultima_atualizacao":"22\/12\/2026 21:00",
-    "mapa_atualizado_em":"2026-12-22T21:00:13.839655-03:00"
+    "pm2_5_pred":12.67,
+    "pm10_pred":12.67,
+    "ultima_atualizacao":"22\/12\/2026 23:00",
+    "mapa_atualizado_em":"2026-12-22T23:21:46.570297-03:00"
   },
   {
     "codigo":"PPTE",
     "nome":"Presidente Prudente",
     "lat":-22.12,
     "lon":-51.4086,
-    "pm2_5_pred":14.2,
-    "pm10_pred":14.6,
-    "ultima_atualizacao":"22\/12\/2026 21:00",
-    "mapa_atualizado_em":"2026-12-22T21:00:13.839655-03:00"
+    "pm2_5_pred":13.4,
+    "pm10_pred":13.8,
+    "ultima_atualizacao":"22\/12\/2026 23:00",
+    "mapa_atualizado_em":"2026-12-22T23:21:46.570297-03:00"
   },
   {
     "codigo":"SPAR",
     "nome":"Araçatuba",
     "lat":-21.1856,
     "lon":-50.4392,
-    "pm2_5_pred":38.9,
-    "pm10_pred":39.6,
-    "ultima_atualizacao":"22\/12\/2026 21:00",
-    "mapa_atualizado_em":"2026-12-22T21:00:13.839655-03:00"
+    "pm2_5_pred":56.9,
+    "pm10_pred":58.0,
+    "ultima_atualizacao":"22\/12\/2026 23:00",
+    "mapa_atualizado_em":"2026-12-22T23:21:46.570297-03:00"
   },
   {
     "codigo":"FRAN",
     "nome":"Franca",
     "lat":-20.5144,
     "lon":-47.3994,
-    "pm2_5_pred":8.0,
-    "pm10_pred":8.3,
-    "ultima_atualizacao":"22\/12\/2026 21:00",
-    "mapa_atualizado_em":"2026-12-22T21:00:13.839655-03:00"
+    "pm2_5_pred":10.0,
+    "pm10_pred":10.4,
+    "ultima_atualizacao":"22\/12\/2026 23:00",
+    "mapa_atualizado_em":"2026-12-22T23:21:46.570297-03:00"
   },
   {
     "codigo":"BAUR",
     "nome":"Bauru",
     "lat":-22.3458,
     "lon":-49.0289,
-    "pm2_5_pred":32.65,
-    "pm10_pred":33.37,
-    "ultima_atualizacao":"22\/12\/2026 21:00",
-    "mapa_atualizado_em":"2026-12-22T21:00:13.839655-03:00"
+    "pm2_5_pred":33.06,
+    "pm10_pred":33.89,
+    "ultima_atualizacao":"22\/12\/2026 23:00",
+    "mapa_atualizado_em":"2026-12-22T23:21:46.570297-03:00"
   },
   {
     "codigo":"UBA1",
     "nome":"Ubatuba",
     "lat":-23.4336,
     "lon":-45.0711,
-    "pm2_5_pred":14.52,
-    "pm10_pred":15.24,
-    "ultima_atualizacao":"22\/12\/2026 21:00",
-    "mapa_atualizado_em":"2026-12-22T21:00:13.839655-03:00"
+    "pm2_5_pred":13.8,
+    "pm10_pred":13.91,
+    "ultima_atualizacao":"22\/12\/2026 23:00",
+    "mapa_atualizado_em":"2026-12-22T23:21:46.570297-03:00"
   },
   {
     "codigo":"ILHA",
     "nome":"Ilha Solteira",
     "lat":-20.4319,
     "lon":-51.3442,
-    "pm2_5_pred":13.9,
-    "pm10_pred":14.5,
-    "ultima_atualizacao":"22\/12\/2026 21:00",
-    "mapa_atualizado_em":"2026-12-22T21:00:13.839655-03:00"
+    "pm2_5_pred":13.49,
+    "pm10_pred":14.11,
+    "ultima_atualizacao":"22\/12\/2026 23:00",
+    "mapa_atualizado_em":"2026-12-22T23:21:46.570297-03:00"
   }
 ]
